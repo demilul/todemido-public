@@ -3,6 +3,37 @@
 User-visible changes to ToDemiDo. Only released versions get their own section —
 the patch level in between is a merge counter, not a statement about the change.
 
+## [1.4.0] — 2026-07-24
+
+### Added
+- **Your own streak is finally visible — and milestones are celebrated.** Until now
+  the flame only showed up next to *friends*; your own streak was nowhere in the app.
+  It now sits in your profile, and hitting 3, 7, 14, 30, 50, 100, 200 or 365 days
+  brings up a card with the number and a burst of confetti. The streak stays strict on
+  purpose: no freezes, no grace days, no jokers — daily means daily.
+- **Due dates can show up in your calendar.** Turn it on and each due task appears as a
+  short entry in a separate "ToDemiDo" calendar, which you can hide or show like any
+  other. Off by default, and the app only ever reads its own calendar — to clear away
+  entries for tasks you have finished. Your other appointments are never touched.
+- **Planned start times become real time blocks.** Give a task a start time and an
+  estimate, and the calendar reserves that stretch. Checking the task off leaves the
+  block in place with a ✓ instead of deleting it, so the day still reads back honestly
+  afterwards.
+- **You can reset and change your password.** A forgotten password now sends a six-digit
+  code you type straight into the app — no link to chase through a browser, and it works
+  even when the mail arrives on another device. Changing your password lives in
+  Settings under Account.
+
+### Changed
+- **Streak days now end at midnight Central European Time, not UTC.** Finishing something
+  at 1 a.m. used to count towards the previous day in summer. Your flame may shift by a
+  single day once, and then stays honest.
+
+### Fixed
+- **The "over your estimate" state now also appears if you were on a break.** Locking
+  your phone during a break and crossing your estimate while away used to leave the Live
+  Activity stuck on the break look. It now switches over on its own.
+
 ## [1.3.0] — 2026-07-19
 
 ### Added
