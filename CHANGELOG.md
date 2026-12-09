@@ -3,6 +3,30 @@
 User-visible changes to ToDemiDo. Only released versions get their own section —
 the patch level in between is a merge counter, not a statement about the change.
 
+## [1.5.0] — 2026-12-09
+
+### Added
+- **End-to-end encryption.** Everything you type — task titles and notes, steps, list
+  names, stores, items and places — is encrypted on your device before it syncs, and
+  sharing with friends still works. Two-factor sign-in, deleting your account right in
+  the app, and reporting or blocking people come with it.
+- **ToDemiDo on Apple Watch.** A focus timer on your wrist with Demi in the middle of the
+  ring. It runs on the watch itself, so it keeps going without your iPhone nearby, and
+  the Live Activity gets its own view in the Smart Stack.
+- **Meet Demi.** A new look built around Demi, a little mochi who reacts to your day
+  without ever judging it: in the app, in new widgets for your next task and for today,
+  and in the app icon, with your own colors for light and dark mode — plus a Pride and a
+  Trans Demi.
+- **On-device help with big tasks.** With Apple Intelligence, Demi suggests small first
+  steps for a task and turns a quick sentence like "call the dentist tomorrow at 9" into
+  a task. It all happens on your device.
+- **Notifications your way.** Turn each kind on or off, get pushes in your device's
+  language, and hear about it when someone adds to a shared shopping list.
+
+### Changed
+- **Made for the iPhone Duo.** Unfolded, lists and details sit side by side; half-folded
+  on a table, the focus timer stands on top with the controls below the fold.
+
 ## [1.4.0] — 2026-07-24
 
 ### Added
