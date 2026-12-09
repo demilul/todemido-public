@@ -7,9 +7,10 @@ the patch level in between is a merge counter, not a statement about the change.
 
 ### Added
 - **End-to-end encryption.** Everything you type — task titles and notes, steps, list
-  names, stores, items and places — is encrypted on your device before it syncs, and
-  sharing with friends still works. Two-factor sign-in, deleting your account right in
-  the app, and reporting or blocking people come with it.
+  names, stores, items and places — is now encrypted on your device, and sharing with
+  friends still works. Until older app versions are retired, a plain copy is kept
+  alongside; it is then deleted in one step. Two-factor sign-in, deleting your account
+  right in the app, and reporting or blocking people come with it.
 - **ToDemiDo on Apple Watch.** A focus timer on your wrist with Demi in the middle of the
   ring. It runs on the watch itself, so it keeps going without your iPhone nearby, and
   the Live Activity gets its own view in the Smart Stack.
