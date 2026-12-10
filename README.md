@@ -5,11 +5,12 @@
 <h1 align="center">ToDemiDo</h1>
 
 <p align="center">
-  <strong>An ADHD-friendly task tracker for iPhone and Apple Watch</strong> — built around
+  <strong>An ADHD-friendly task tracker for iPhone, iPad and Apple Watch</strong> — built around
   frictionless capture, a distraction-free focus mode, and doing things <em>together</em> with friends.
 </p>
 
-> **Current version: 1.5.0** · in active development
+> **Latest release: 1.5.0** · **1.6.0 in development:** coins, a kiosk and a room for Demi
+>
 > This repository is a public showcase. The source code is kept in a private repository.
 
 ## The idea in one paragraph
@@ -17,55 +18,100 @@
 Most task apps assume you already know what to do and simply forgot. ToDemiDo assumes the harder
 part is **starting** — so capturing a thought costs one field (only the title is required),
 planning a day is a deliberate act separate from deadlines, and finishing something is rewarded
-immediately with confetti, points and a streak. Where other apps nag, this one tries to make the
-next step small enough to take — and Demi, a little mochi, keeps you company without ever judging
-your day. It is built for a single person's real use, in German and English,
+immediately with confetti, points, coins and a streak. Where other apps nag, this one tries to make
+the next step small enough to take — and Demi, a little mochi, keeps you company without ever
+judging your day. It is built for a single person's real use, in German and English,
 and it is deliberately **online-first** rather than a sync-conflict engine.
 
-## What's in the app today
+## What's in the app
+
+### Getting things done
 
 - **Tasks** — only the title is mandatory, so a thought can be captured instantly. Deliberately few
   priorities (*Ruhig · Wichtig · Dringend*), plus subtasks, notes, due dates, time estimates and
   optional location reminders. Completed work moves to an archive. With Apple Intelligence, the
-  app suggests small first steps for a big task and turns a quick sentence into a task, entirely
-  on the device.
+  app suggests small first steps for a big task and turns a quick sentence like "call the dentist
+  tomorrow at 9" into a task, entirely on the device.
 - **Day plan, not just deadlines** — *when something is due* and *when you will do it* are two
   different fields. A day-budget bar makes over-planning visible; there is deliberately **no
   rollover**, so unfinished work doesn't silently pile up into a debt heap.
-- **Recurring tasks** — day-based series ("every X days", "on weekdays") and, since 1.3.0,
-  intraday ones ("every X hours") for habit nudges. Each occurrence is its own task, so every
-  completion earns its reward and keeps streaks intact.
-- **Focus** — a distraction-free Pomodoro timer with a **Live Activity** on the Lock Screen and in
-  the Dynamic Island, including an "over your estimate" state. Focus sessions can also be **shared**:
-  a room with a common timer where friends see each other's progress as numbers only, never contents.
-- **Apple Watch** — a focus timer on your wrist with Demi in the middle of the ring. It runs on the
-  watch itself, so it keeps going without your iPhone nearby.
-- **Widgets** — Demi, today's progress and your next task on the Home Screen and Lock Screen.
+- **Recurring tasks** — day-based series ("every X days", "on weekdays") and intraday ones
+  ("every X hours") for habit nudges. Each occurrence is its own task, so every completion earns
+  its reward and keeps streaks intact.
+- **Your calendar, if you want it** — due dates and planned time blocks can show up in a separate
+  "ToDemiDo" calendar. Off by default; the app never touches your other appointments.
 - **Shopping** — separate shopping lists, items grouped by **store**, recurring items, and
   location-based reminders when open items are near a store. The geofencing runs entirely on-device;
   location data never leaves the phone.
-- **Competition** — a fair, cheat-resistant point system. Your own tasks give a small capped point;
-  tasks assigned by a friend give priority-weighted points that the assigner can contest for 42 hours.
-  Weekly reset, leaderboard among friends, mutual progress sharing.
+
+### Focus
+
+- **Pomodoro timer** — distraction-free, with a **Live Activity** on the Lock Screen and in the
+  Dynamic Island, including an "over your estimate" state.
+- **Focus together** — share a session with friends, or open a running one so friends can join
+  without an invitation. Everyone sees a common timer and each other's progress as numbers only,
+  never contents.
+- **Demi's room while you focus** *(coming in 1.6.0)* — during a focus run, Demi's room takes the place
+  of the timer ring. Leave the device untouched for a while and the room fills the screen as a
+  standby, with the phase and time on top; a tap brings you back. You choose the delay, or turn
+  standby off.
+- **Apple Watch** — a focus timer on your wrist with Demi in the middle of the ring. It runs on the
+  watch itself, so it keeps going without your iPhone nearby, and the Live Activity has its own view
+  in the Smart Stack. From 1.6.0, the watch also shows your coins and Demi's outfit.
+
+### Demi, coins and the kiosk *(coming in 1.6.0)*
+
+- **Coins for what you get done** — one for every finished task (up to 20 a day), every focus phase
+  you see through to the end, every shopping list you tick off completely, five for each streak
+  milestone, and a daily coin you collect with a tap. A coin hops over to Demi each time.
+  Deliberately **reward-only**: coins never expire, nothing is ever taken away, and Demi never goes
+  hungry or sad on a slow day.
+- **A kiosk** — swap coins for accessories, from a bow to a magic wand, and for furniture, wallpaper
+  and floors for Demi's room. Fixed prices, no random rewards, no limited-time offers, no real money.
+  Try anything on first, even before you have the coins.
+- **Demi wears it everywhere** — in the app, in widgets, in the Live Activity and on Apple Watch.
+- **A room that lives** — it follows Demi's mood: asleep in bed when everything is done, tea on a
+  focus break, at the desk while you focus, and evening after dark. Now and then Demi does something
+  small with what you've furnished — waters the plant, feeds the goldfish, plays the guitar, watches
+  for shooting stars — and hops across the room to get there.
+- **One switch turns it all off** — coins, kiosk and room disappear on all your devices. Coins keep
+  collecting quietly, so nothing is lost if you switch it back on.
+
+### Together
+
 - **Friends, sharing & delegating** — friendships by request/accept (not by typing arbitrary
   e-mail addresses), blocking, sharing a single task or a whole list, and assigning a task so it
   leaves your list and reminds only the person responsible.
+- **Competition** — a fair, cheat-resistant point system. Your own tasks give a small capped point;
+  tasks assigned by a friend give priority-weighted points that the assigner can contest for 42 hours.
+  Weekly reset, leaderboard among friends, mutual progress sharing.
 - **Streaks & milestones** — consecutive days with at least one completed task, celebrated at
   thresholds with confetti and a card. Deliberately hard: a missed day resets it.
-- **Privacy & safety** — everything you type (task titles and notes, steps, list names, stores,
-  items and places) is encrypted on your device, and sharing still works. Until older app versions
-  are retired, a plain copy is kept alongside; it is then deleted in one step. Optional two-factor
-  sign-in, deleting your account in the app, and reporting or blocking people.
+- **Notifications** — local reminders for due dates and places, an inbox for friend requests,
+  assignments and cheers, and optional push in your device's language. Every kind can be switched
+  off on its own.
+
+### Around the app
+
+- **Widgets** — Demi, today's progress and your next task on the Home Screen and Lock Screen.
+- **Made for wide screens** — on iPad and on the unfolded iPhone Duo, lists and details sit side by
+  side; half-folded on a table, the focus timer stands on top with the controls below the fold.
 - **Personalisation** — light/dark appearance and a colour accent as two independent axes, a Demi
   look (including Pride and Trans) and your own app icon colours for light and dark mode. German
   and English throughout.
-- **Made for the iPhone Duo** — unfolded, lists and details sit side by side; half-folded on a
-  table, the focus timer stands on top with the controls below the fold.
+- **Sign-in** — e-mail and password, Sign in with Apple or a Google account. A forgotten password is
+  reset with a six-digit code right in the app, and two-factor sign-in with an authenticator app is
+  optional.
+- **Privacy & safety** — everything you type (task titles and notes, steps, list names, stores,
+  items and places) is encrypted on your device, and sharing still works. Until older app versions
+  are retired, a plain copy is kept alongside; it is then deleted in one step. You can delete your
+  account in the app and report or block people.
 
 ## How it is built
 
-- **Client:** Swift / SwiftUI for iOS and watchOS, with a WidgetKit extension for the Live
-  Activity and the widgets. On-device features use Apple's Foundation Models.
+- **Client:** Swift / SwiftUI for iOS, iPadOS and watchOS, with a WidgetKit extension for the Live
+  Activity and the widgets. On-device features use Apple's Foundation Models. Demi, the accessories
+  and the room are drawn in code rather than shipped as images, so they stay sharp at every size.
 - **Encryption:** content is encrypted on the device with per-task and per-list keys, and shared
   through keys wrapped for each recipient. The old plaintext columns stay only until the last
   older app version is retired.
@@ -74,7 +120,9 @@ and it is deliberately **online-first** rather than a sync-conflict engine.
   offline edit queue, only a small display cache for a fast cold start.
 - **Scoring integrity:** points live in an append-only ledger with per-day and per-friend caps, so
   the competition can't be farmed; recurring series are structurally limited to one scoring
-  completion per day.
+  completion per day. Coins have a ledger of their own, kept apart from points: the server grants
+  them, counts a focus phase once even when iPhone and Apple Watch both report it, and books every
+  purchase in a single step.
 - **Design decisions** are recorded as ADRs, and the domain vocabulary lives in a glossary — both in
   the private repository.
 

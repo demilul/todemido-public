@@ -3,6 +3,41 @@
 User-visible changes to ToDemiDo. Only released versions get their own section —
 the patch level in between is a merge counter, not a statement about the change.
 
+## [1.6.0] — unreleased
+
+### Added
+- **Demi collects coins for what you get done.** One for every finished task (up to 20
+  a day), every focus phase you see through to the end — on iPhone, iPad or Apple
+  Watch — and every shopping list you tick off completely, plus five for each streak
+  milestone and a daily coin you collect with a tap when you drop by. A coin hops over
+  to Demi each time. Deliberately reward-only: coins never
+  expire, nothing is ever taken away, and Demi never goes hungry or sad on a slow day.
+- **A kiosk for Demi.** Swap coins for fourteen accessories, from a bow to a magic wand,
+  and twenty-nine pieces for Demi's room, from a guitar to a fireplace. Everything has a fixed
+  price and stays on the shelf — no random rewards, no limited-time offers, no real
+  money. Try anything on first to see it on Demi or in the room, even before you have
+  the coins.
+- **Demi wears what you pick, everywhere.** Beanie, glasses, scarf and the rest show
+  up in the app, in widgets, in the Live Activity and on Apple Watch.
+- **Demi has a room.** Furnish it with a bed, a tea table, a desk, plants, wallpaper
+  and floors. The room follows Demi's mood: asleep in bed when everything is done, tea
+  on a focus break, at the desk while you focus. Long-press Demi above your task list
+  to drop by — after dark, it's evening in there too.
+- **Demi keeps you company while you focus.** During a focus session you see Demi's
+  room instead of the timer ring, and if you leave your device untouched for a while,
+  the room becomes a standby screen with the time on top — a tap brings you back. Now
+  and then Demi does something small with what you've furnished: waters the plant,
+  reads a book, plays the guitar on a break. You choose the delay, or turn standby off,
+  in Settings.
+- **Little moments in Demi's room.** Feed the goldfish, roast a marshmallow by the
+  fireplace, watch for shooting stars through the telescope, or dance to a record with
+  headphones on. Every accessory has its own small move, from a slipping crown to a
+  balloon that tries to float away. Demi hops over to wherever it's headed: into bed,
+  behind the desk or into the beanbag.
+- **One switch turns it all off.** "Coins and Demi's room" in Settings hides coins,
+  kiosk and room on all your devices. Coins keep collecting quietly, so nothing is lost
+  if you switch it back on.
+
 ## [1.5.0] — 2026-12-09
 
 ### Added
