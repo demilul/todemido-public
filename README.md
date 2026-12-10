@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/icon.png" alt="ToDemiDo app icon" width="140">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.png">
+    <img src="assets/icon.png" alt="ToDemiDo app icon: Demi, a little mochi" width="140">
+  </picture>
 </p>
 
 <h1 align="center">ToDemiDo</h1>
@@ -25,7 +28,15 @@ and it is deliberately **online-first** rather than a sync-conflict engine.
 
 ## What's in the app
 
+*All screenshots are taken in the app's demo mode; people, tasks and numbers are made up.*
+
 ### Getting things done
+
+<p align="center">
+  <img src="assets/screenshots/tasks.png" width="220" alt="Task list with Demi, the coin counter, the daily coin and the stamp card">
+  <img src="assets/screenshots/milestone.png" width="220" alt="Milestone card: 30 days in a row">
+  <img src="assets/screenshots/shopping.png" width="220" alt="Shopping list grouped by store">
+</p>
 
 - **Tasks** — only the title is mandatory, so a thought can be captured instantly. Deliberately few
   priorities (*Ruhig · Wichtig · Dringend*), plus subtasks, notes, due dates, time estimates and
@@ -46,6 +57,12 @@ and it is deliberately **online-first** rather than a sync-conflict engine.
 
 ### Focus
 
+<p align="center">
+  <img src="assets/screenshots/focus-session.png" width="220" alt="Shared focus session with friends">
+  <img src="assets/screenshots/focus-room.png" width="220" alt="Focus timer with Demi's room, Demi at the desk">
+  <img src="assets/screenshots/watch.png" width="137" alt="Focus timer on Apple Watch">
+</p>
+
 - **Pomodoro timer** — distraction-free, with a **Live Activity** on the Lock Screen and in the
   Dynamic Island, including an "over your estimate" state.
 - **Focus together** — share a session with friends, or open a running one so friends can join
@@ -59,7 +76,25 @@ and it is deliberately **online-first** rather than a sync-conflict engine.
   watch itself, so it keeps going without your iPhone nearby, and the Live Activity has its own view
   in the Smart Stack. From 1.6.0, the watch also shows your coins and Demi's outfit.
 
+**Standby** *(coming in 1.6.0)* — on iPhone, on the closed iPhone Duo and unfolded, by day and in the evening:
+
+<p align="center">
+  <img src="assets/screenshots/focus-standby.png" width="220" alt="Standby on iPhone: Demi's room with the focus time on top">
+  <img src="assets/screenshots/room-evening.png" width="220" alt="Standby in the evening: fireplace, cuckoo clock and fairy lights">
+  <img src="assets/screenshots/duo-closed-standby.png" width="256" alt="Standby on the outer screen of the closed iPhone Duo">
+</p>
+<p align="center">
+  <img src="assets/screenshots/duo-standby.png" width="400" alt="Standby on the unfolded iPhone Duo">
+  <img src="assets/screenshots/duo-standby-evening.png" width="400" alt="Standby on the unfolded iPhone Duo in the evening">
+</p>
+
 ### Demi, coins and the kiosk *(coming in 1.6.0)*
+
+<p align="center">
+  <img src="assets/screenshots/coins.png" width="220" alt="Demi's coins and how to collect them">
+  <img src="assets/screenshots/kiosk.png" width="220" alt="Kiosk with accessories for Demi">
+  <img src="assets/screenshots/try-on.png" width="220" alt="Trying on a scarf before buying it">
+</p>
 
 - **Coins for what you get done** — one for every finished task (up to 20 a day), every focus phase
   you see through to the end, every shopping list you tick off completely, five for each streak
@@ -79,6 +114,11 @@ and it is deliberately **online-first** rather than a sync-conflict engine.
 
 ### Together
 
+<p align="center">
+  <img src="assets/screenshots/competition.png" width="220" alt="Weekly competition among friends">
+  <img src="assets/screenshots/friends.png" width="220" alt="Friends with a request, an open session and cheers">
+</p>
+
 - **Friends, sharing & delegating** — friendships by request/accept (not by typing arbitrary
   e-mail addresses), blocking, sharing a single task or a whole list, and assigning a task so it
   leaves your list and reminds only the person responsible.
@@ -92,6 +132,11 @@ and it is deliberately **online-first** rather than a sync-conflict engine.
   off on its own.
 
 ### Around the app
+
+<p align="center">
+  <img src="assets/screenshots/duo-split.png" width="440" alt="Unfolded iPhone Duo: task list and details side by side">
+  <img src="assets/screenshots/duo-tabletop.png" width="320" alt="iPhone Duo tabletop layout: Demi's room and the timer above the fold, controls below">
+</p>
 
 - **Widgets** — Demi, today's progress and your next task on the Home Screen and Lock Screen.
 - **Made for wide screens** — on iPad and on the unfolded iPhone Duo, lists and details sit side by
@@ -133,3 +178,5 @@ See [CHANGELOG.md](CHANGELOG.md) and the [Releases](../../releases) tab.
 ---
 
 *ToDemiDo is a personal project, shown publicly — but not open source.*
+
+<sub>Device frames are Apple Product Bezels from Apple Design Resources, used under Apple's license for showing app designs; they may not be extracted or reused. Apple, Apple Watch, iPad and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries.</sub>
